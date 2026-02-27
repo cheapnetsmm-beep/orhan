@@ -1,0 +1,12 @@
+{
+  "name": "topfollow-app",
+  "version": "1.0.0",
+  "description": "TopFollow APK - Official Download Site",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.5"
+  }
+}

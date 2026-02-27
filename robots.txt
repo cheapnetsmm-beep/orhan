@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /compress.js
+Disallow: /server.js
+Disallow: /package.json
+Disallow: /node_modules/
+
+Sitemap: https://topfollowapkapp.com/sitemap.xml
